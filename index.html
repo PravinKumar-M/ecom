@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison — Thoughtful Home Goods</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+
+<!-- data-page tells script.js which initialisation path to run -->
+<body data-page="home">
+
+  <!-- ══ NAVBAR ═══════════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="navbar__logo">Mai<span>son</span></a>
+
+      <!-- Desktop search -->
+      <div class="navbar__search">
+        <svg class="navbar__search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          type="search"
+          class="search-input"
+          placeholder="Search products…"
+          aria-label="Search products"
+        />
+      </div>
+
+      <!-- Desktop nav links -->
+      <ul class="navbar__links" role="list">
+        <li><a href="index.html" class="active">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Journal</a></li>
+      </ul>
+
+      <!-- Cart button -->
+      <a href="Cart.html" class="navbar__cart" aria-label="View cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        Cart
+        <span class="navbar__cart-count">0</span>
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button
+        class="navbar__hamburger"
+        id="hamburger-btn"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="navbar__mobile" id="mobile-menu" role="menu">
+      <a href="index.html">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Journal</a>
+      <a href="cart.html">Cart</a>
+      <!-- Mobile search -->
+      <div class="navbar__search" style="margin-top:8px;max-width:100%;">
+        <svg class="navbar__search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          type="search"
+          class="search-input"
+          placeholder="Search products…"
+          aria-label="Search products mobile"
+          style="max-width:100%;"
+        />
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO BANNER ══════════════════════════════════════════ -->
+  <section class="hero" aria-label="Featured collection">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">New Arrivals — Spring 2025</span>
+      <h1 class="hero__title">Objects made to <em>last</em></h1>
+      <p class="hero__subtitle">
+        A considered edit of home goods — crafted from honest materials,
+        designed to deepen with age. No fast trends. No disposable things.
+      </p>
+      <a href="#products" class="hero__cta">
+        Shop the Collection
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="5" y1="12" x2="19" y2="12"/>
+          <polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══ PRODUCT GRID ═════════════════════════════════════════ -->
+  <section class="products-section" id="products" aria-label="Product listing">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>The Collection</h2>
+          <p>Handpicked goods for the considered home</p>
+        </div>
+        <a href="#" class="section-header__link">View all →</a>
+      </div>
+
+      <!-- Product cards are injected here by script.js -->
+      <div class="products-grid" id="product-grid" role="list">
+        <!-- Loading skeleton placeholder -->
+        <p style="grid-column:1/-1;color:var(--muted);font-size:.9rem;">Loading products…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="navbar__logo" style="color:#fff;">Mai<span>son</span></span>
+          <p>Thoughtful objects for everyday life. Shipped carbon-neutral from our studio.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <h4>Shop</h4>
+          <a href="#">All Products</a>
+          <a href="#">Lighting</a>
+          <a href="#">Textiles</a>
+          <a href="#">Kitchen</a>
+        </nav>
+        <nav class="footer__links" aria-label="Company links">
+          <h4>Company</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Journal</a>
+          <a href="#">Stockists</a>
+        </nav>
+        <nav class="footer__links" aria-label="Support links">
+          <h4>Support</h4>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Maison. All rights reserved.</span>
+        <span>Privacy · Terms · Accessibility</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Scripts ────────────────────────────────────────────── -->
+  <!-- Load product data first, then the main script -->
+  <script src="index.js"></script>
+  <script src="Script.js"></script>
+</body>
+</html>
